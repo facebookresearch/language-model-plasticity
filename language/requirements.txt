@@ -1,5 +1,5 @@
 absl-py
-aiohttp==3.7.4.post0
+aiohttp==3.13.3
 antlr4-python3-runtime
 anykeystore==0.2
 apex==0.9.10.dev0
