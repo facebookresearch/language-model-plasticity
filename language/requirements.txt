@@ -257,7 +257,7 @@ typing-extensions==4.7.1
 urllib3
 velruse==1.1.1
 venusian==3.0.0
-virtualenv==20.4.3
+virtualenv==20.36.1
 wandb==0.15.12
 wcwidth==0.2.5
 webencodings==0.5.1
