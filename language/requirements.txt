@@ -46,7 +46,7 @@ decorator==4.4.2
 defusedxml==0.7.1
 dill==0.3.6
 distlib==0.3.1
-distributed==2.30.1
+distributed==2026.1.1
 docker-pycreds==0.4.0
 editdistance==0.5.3
 einops==0.6.1
