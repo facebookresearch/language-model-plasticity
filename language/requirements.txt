@@ -162,7 +162,7 @@ pre-commit==2.11.1
 prometheus-client==0.14.1
 promise==2.3
 prompt-toolkit==3.0.17
-protobuf==3.15.6
+protobuf==5.29.6
 psutil==5.8.0
 ptyprocess==0.7.0
 pure-eval==0.2.2
